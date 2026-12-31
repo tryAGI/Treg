@@ -58,6 +58,7 @@ namespace Treg
         /// <param name="platformOverflow"></param>
         /// <param name="archive"></param>
         /// <param name="ownKeyFallback"></param>
+        /// <param name="publicSkills"></param>
         /// <param name="budgetDims"></param>
         /// <param name="primaryDim"></param>
         /// <param name="connectReturnHosts"></param>
@@ -75,6 +76,7 @@ namespace Treg
             bool? platformOverflow = default,
             bool? archive = default,
             bool? ownKeyFallback = default,
+            bool? publicSkills = default,
             global::System.Collections.Generic.IList<string>? budgetDims = default,
             string? primaryDim = default,
             global::System.Collections.Generic.IList<string>? connectReturnHosts = default,
