@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+
+  <PropertyGroup Label="Nuget">
+    <PackageId>tryAGI.Treg</PackageId>
+    <Description>C# SDK for Treg, one API and one key for thousands of agent tools: search the catalog, compare prices and call web search, scraping, SEO, social, enrichment and media tools.</Description>
+    <PackageTags>csharp;dotnet;sdk;ai;autosdk;openapi;treg;ai-agents;search</PackageTags>
+  </PropertyGroup>
+
+</Project>
