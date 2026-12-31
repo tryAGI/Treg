@@ -41,6 +41,12 @@ namespace Treg
         /// <summary>
         ///
         /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("public_skills")]
+        public bool? PublicSkills { get; set; }
+
+        /// <summary>
+        ///
+        /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("budget_dims")]
         public global::System.Collections.Generic.IList<string>? BudgetDims { get; set; }
 
@@ -88,6 +94,7 @@ namespace Treg
         /// <param name="platformOverflow"></param>
         /// <param name="archive"></param>
         /// <param name="ownKeyFallback"></param>
+        /// <param name="publicSkills"></param>
         /// <param name="budgetDims"></param>
         /// <param name="primaryDim"></param>
         /// <param name="connectReturnHosts"></param>
@@ -103,6 +110,7 @@ namespace Treg
             bool? platformOverflow,
             bool? archive,
             bool? ownKeyFallback,
+            bool? publicSkills,
             global::System.Collections.Generic.IList<string>? budgetDims,
             string? primaryDim,
             global::System.Collections.Generic.IList<string>? connectReturnHosts,
@@ -115,6 +123,7 @@ namespace Treg
             this.PlatformOverflow = platformOverflow;
             this.Archive = archive;
             this.OwnKeyFallback = ownKeyFallback;
+            this.PublicSkills = publicSkills;
             this.BudgetDims = budgetDims;
             this.PrimaryDim = primaryDim;
             this.ConnectReturnHosts = connectReturnHosts;
