@@ -226,131 +226,135 @@ namespace Treg
         /// <summary>
         ///
         /// </summary>
-        public global::Treg.RoleIn? Type47 { get; set; }
+        public global::Treg.ReviewOffersIn? Type47 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Treg.RunIn? Type48 { get; set; }
+        public global::Treg.RoleIn? Type48 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Treg.RunReportIn? Type49 { get; set; }
+        public global::Treg.RunIn? Type49 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Treg.SecretIn? Type50 { get; set; }
+        public global::Treg.RunReportIn? Type50 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Treg.SecretUpdate? Type51 { get; set; }
+        public global::Treg.SecretIn? Type51 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Treg.SkillAnalyzeIn? Type52 { get; set; }
+        public global::Treg.SecretUpdate? Type52 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Treg.SkillFileIn>? Type53 { get; set; }
+        public global::Treg.SkillAnalyzeIn? Type53 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Treg.SkillFileIn? Type54 { get; set; }
+        public global::System.Collections.Generic.IList<global::Treg.SkillFileIn>? Type54 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Treg.SkillImportIn? Type55 { get; set; }
+        public global::Treg.SkillFileIn? Type55 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.Dictionary<string, string>? Type56 { get; set; }
+        public global::Treg.SkillImportIn? Type56 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Treg.SkillIn? Type57 { get; set; }
+        public global::System.Collections.Generic.Dictionary<string, string>? Type57 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Treg.SkillSecretIn>? Type58 { get; set; }
+        public global::Treg.SkillIn? Type58 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Treg.SkillSecretIn? Type59 { get; set; }
+        public global::System.Collections.Generic.IList<global::Treg.SkillSecretIn>? Type59 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Treg.SkillToolIn>? Type60 { get; set; }
+        public global::Treg.SkillSecretIn? Type60 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Treg.SkillToolIn? Type61 { get; set; }
+        public global::System.Collections.Generic.IList<global::Treg.SkillToolIn>? Type61 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Treg.SpendCapIn? Type62 { get; set; }
+        public global::Treg.SkillToolIn? Type62 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Treg.TagBudgetIn? Type63 { get; set; }
+        public global::Treg.SpendCapIn? Type63 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Treg.TokenConnectIn? Type64 { get; set; }
+        public global::Treg.TagBudgetIn? Type64 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Treg.ToolIn? Type65 { get; set; }
+        public global::Treg.TokenConnectIn? Type65 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Treg.ToolUpdate? Type66 { get; set; }
+        public global::Treg.ToolIn? Type66 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Treg.TopupIn? Type67 { get; set; }
+        public global::Treg.ToolUpdate? Type67 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Treg.CatalogCost? Type68 { get; set; }
+        public global::Treg.TopupIn? Type68 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Treg.CatalogObserved? Type69 { get; set; }
+        public global::Treg.CatalogCost? Type69 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public long? Type70 { get; set; }
+        public global::Treg.CatalogObserved? Type70 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Treg.CatalogDailyFree? Type71 { get; set; }
+        public long? Type71 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Treg.CatalogTool? Type72 { get; set; }
+        public global::Treg.CatalogDailyFree? Type72 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Treg.CatalogSearchAnswer? Type73 { get; set; }
+        public global::Treg.CatalogTool? Type73 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::System.Collections.Generic.IList<global::Treg.CatalogTool>? Type74 { get; set; }
+        public global::Treg.CatalogSearchAnswer? Type74 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Treg.CatalogToolDetails? Type75 { get; set; }
+        public global::System.Collections.Generic.IList<global::Treg.CatalogTool>? Type75 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Treg.HomeSummary? Type76 { get; set; }
+        public global::Treg.CatalogToolDetails? Type76 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Treg.BalanceSummary? Type77 { get; set; }
+        public global::Treg.HomeSummary? Type77 { get; set; }
         /// <summary>
         ///
         /// </summary>
-        public global::Treg.ListProviderResourcesSource? Type78 { get; set; }
+        public global::Treg.BalanceSummary? Type78 { get; set; }
+        /// <summary>
+        ///
+        /// </summary>
+        public global::Treg.ListProviderResourcesSource? Type79 { get; set; }
 
         /// <summary>
         ///

@@ -127,6 +127,11 @@ namespace Treg
         /// <summary>
         ///
         /// </summary>
+        public MeClient Me { get; }
+
+        /// <summary>
+        ///
+        /// </summary>
         public MediaClient Media { get; }
 
         /// <summary>
