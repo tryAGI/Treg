@@ -14,7 +14,7 @@ namespace Treg
                 {                    new global::Treg.EndPointAuthorizationRequirement
                     {
                         Type = "ApiKey",
-                        SchemeId = "ApikeyXTregToken",
+                        SchemeId = "ApiKeyInHeader",
                         Location = "Header",
                         Name = "X-Treg-Token",
                         FriendlyName = "ApiKeyInHeader",

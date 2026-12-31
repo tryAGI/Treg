@@ -5,26 +5,6 @@ namespace Treg
 {
     public partial class CatalogClient
     {
-
-
-        private static readonly global::Treg.EndPointSecurityRequirement s_CatalogSearchSecurityRequirement0 =
-            new global::Treg.EndPointSecurityRequirement
-            {
-                Authorizations = new global::Treg.EndPointAuthorizationRequirement[]
-                {                    new global::Treg.EndPointAuthorizationRequirement
-                    {
-                        Type = "ApiKey",
-                        SchemeId = "ApikeyXTregToken",
-                        Location = "Header",
-                        Name = "X-Treg-Token",
-                        FriendlyName = "ApiKeyInHeader",
-                    },
-                },
-            };
-        private static readonly global::Treg.EndPointSecurityRequirement[] s_CatalogSearchSecurityRequirements =
-            new global::Treg.EndPointSecurityRequirement[]
-            {                s_CatalogSearchSecurityRequirement0,
-            };
         partial void PrepareCatalogSearchArguments(
             global::System.Net.Http.HttpClient httpClient,
             ref string? q,
@@ -161,12 +141,6 @@ namespace Treg
                 engine: ref engine,
                 free: ref free);
 
-
-            var __authorizations = global::Treg.EndPointSecurityResolver.ResolveAuthorizations(
-                availableAuthorizations: Authorizations,
-                securityRequirements: s_CatalogSearchSecurityRequirements,
-                operationName: "CatalogSearchAsync");
-
             using var __timeoutCancellationTokenSource = global::Treg.AutoSDKRequestOptionsSupport.CreateTimeoutCancellationTokenSource(
                 clientOptions: Options,
                 requestOptions: requestOptions,
@@ -207,23 +181,6 @@ namespace Treg
                 __httpRequest.Version = global::System.Net.HttpVersion.Version11;
                 __httpRequest.VersionPolicy = global::System.Net.Http.HttpVersionPolicy.RequestVersionOrHigher;
 #endif
-
-            foreach (var __authorization in __authorizations)
-            {
-                if (__authorization.Type == "Http" ||
-                    __authorization.Type == "OAuth2" ||
-                    __authorization.Type == "OpenIdConnect")
-                {
-                    __httpRequest.Headers.Authorization = new global::System.Net.Http.Headers.AuthenticationHeaderValue(
-                        scheme: __authorization.Name,
-                        parameter: __authorization.Value);
-                }
-                else if (__authorization.Type == "ApiKey" &&
-                         __authorization.Location == "Header")
-                {
-                    __httpRequest.Headers.Add(__authorization.Name, __authorization.Value);
-                }
-            }
                 global::Treg.AutoSDKRequestOptionsSupport.ApplyHeaders(
                     request: __httpRequest,
                     clientHeaders: Options.Headers,

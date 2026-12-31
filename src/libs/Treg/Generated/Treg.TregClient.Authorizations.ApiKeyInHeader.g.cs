@@ -26,7 +26,7 @@ namespace Treg
             Authorizations.Add(new global::Treg.EndPointAuthorization
             {
                 Type = "ApiKey",
-                SchemeId = "ApikeyXTregToken",
+                SchemeId = "ApiKeyInHeader",
                 Location = "Header",
                 Name = "X-Treg-Token",
                 Value = apiKey,

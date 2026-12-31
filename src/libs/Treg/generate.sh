@@ -16,5 +16,4 @@ dotnet tool run autosdk -- generate openapi.yaml \
   --clientClassName TregClient \
   --targetFramework net10.0 \
   --output Generated \
-  --security-scheme ApiKey:Header:X-Treg-Token \
   --exclude-deprecated-operations

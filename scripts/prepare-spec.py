@@ -111,4 +111,11 @@ while True:
         del schemas[name]
 
 spec['servers'] = [{'url': 'https://treg.to'}]
+# The document names no credential. The catalog answers without one, so a client must not ask for a key there.
+spec['components']['securitySchemes'] = {'ApiKeyInHeader': {'type': 'apiKey', 'in': 'header', 'name': 'X-Treg-Token'}}
+spec['security'] = [{'ApiKeyInHeader': []}]
+for path, item in paths.items():
+    if path.startswith('/catalog/') and path != '/catalog/daily-free':
+        for operation in item.values():
+            operation['security'] = []
 destination.write_text(json.dumps(spec, indent=2, ensure_ascii=False) + '\n')

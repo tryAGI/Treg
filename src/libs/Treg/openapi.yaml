@@ -48,7 +48,8 @@
         "tags": [
           "catalog"
         ],
-        "parameters": []
+        "parameters": [],
+        "security": []
       }
     },
     "/catalog/platforms": {
@@ -73,7 +74,8 @@
         "tags": [
           "catalog"
         ],
-        "parameters": []
+        "parameters": [],
+        "security": []
       }
     },
     "/catalog/platforms/{slug}": {
@@ -128,7 +130,8 @@
         },
         "tags": [
           "catalog"
-        ]
+        ],
+        "security": []
       }
     },
     "/catalog/providers/{service}": {
@@ -173,7 +176,8 @@
         },
         "tags": [
           "catalog"
-        ]
+        ],
+        "security": []
       }
     },
     "/catalog/search": {
@@ -273,7 +277,8 @@
         },
         "tags": [
           "catalog"
-        ]
+        ],
+        "security": []
       }
     },
     "/catalog/daily-free": {
@@ -323,7 +328,8 @@
         "tags": [
           "catalog"
         ],
-        "parameters": []
+        "parameters": [],
+        "security": []
       }
     },
     "/catalog/endpoints/{endpoint_id}": {
@@ -366,7 +372,8 @@
         },
         "tags": [
           "catalog"
-        ]
+        ],
+        "security": []
       }
     },
     "/feedback": {
@@ -10706,11 +10713,23 @@
         },
         "additionalProperties": true
       }
+    },
+    "securitySchemes": {
+      "ApiKeyInHeader": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "X-Treg-Token"
+      }
     }
   },
   "servers": [
     {
       "url": "https://treg.to"
+    }
+  ],
+  "security": [
+    {
+      "ApiKeyInHeader": []
     }
   ]
 }
