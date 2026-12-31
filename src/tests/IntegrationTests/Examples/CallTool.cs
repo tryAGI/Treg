@@ -17,7 +17,7 @@ public partial class Tests
         //// The free route is never charged. Without the suffix set MaximumCostUsd, and an idempotency key for safe retries.
         var result = await client.CallAsync("treg.web.search" + TregClient.FreeSuffix, new TregCall
         {
-            JsonBody = """{"query":"AI agents"}""",
+            JsonBody = """{"q":"AI agents"}""",
             MaximumCostUsd = 0.01m,
         });
 

@@ -102,7 +102,7 @@ public sealed partial class TregClient
                     throw new InvalidOperationException(
                         $"The answer is longer than {maximum} bytes. The call may have been charged; read it with Calls.GetCallResultAsync.");
                 }
-                answer.Write(buffer, 0, read);
+                await answer.WriteAsync(buffer.AsMemory(0, read), cancellationToken).ConfigureAwait(false);
             }
             return answer.ToArray();
         }
