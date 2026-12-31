@@ -102,6 +102,7 @@ namespace Treg
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Treg.ReviewIn))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Treg.ReviewInUsefulness), TypeInfoPropertyName = "ReviewInUsefulness2")]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Treg.ReviewInBasis), TypeInfoPropertyName = "ReviewInBasis2")]
+    [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Treg.ReviewOffersIn))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Treg.RoleIn))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Treg.RunIn))]
     [global::System.Text.Json.Serialization.JsonSerializable(typeof(global::Treg.RunReportIn))]

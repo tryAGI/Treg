@@ -1314,6 +1314,51 @@
         ]
       }
     },
+    "/me/review-offers": {
+      "put": {
+        "summary": "Set Review Offers",
+        "description": "Whether agents may offer to post a review on your behalf. Yours, in every team.",
+        "operationId": "set_review_offers",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReviewOffersIn"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true,
+                  "title": "Response Set Review Offers Me Review Offers Put"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        },
+        "tags": [
+          "me"
+        ]
+      }
+    },
     "/auth/me": {
       "get": {
         "summary": "Auth Me",
@@ -9443,6 +9488,20 @@
           "usefulness"
         ],
         "title": "ReviewIn"
+      },
+      "ReviewOffersIn": {
+        "properties": {
+          "enabled": {
+            "type": "boolean",
+            "title": "Enabled"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "enabled"
+        ],
+        "title": "ReviewOffersIn"
       },
       "RoleIn": {
         "properties": {
